@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Todo Home</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="home.js" defer></script>
+</head>
+<body class="bg-green-100">
+  <h1 class="font-serif text-center text-[40px] text-orange-400">HOME</h1>
+
+<a href="/pages/add.html">
+  <button class="absolute right-20 bg-green-300 rounded-xl p-2 cursor-pointer">CREATE TODO</button>
+</a>
+
+  <div class="mt-20 px-10">
+    <table class="w-full border-collapse border border-gray-400">
+      <thead>
+        <tr class="bg-gray-200">
+          <th class="border border-gray-400 px-4 py-2">SL No.</th>
+          <th class="border border-gray-400 px-4 py-2">Title</th>
+          <th class="border border-gray-400 px-4 py-2">Details</th>
+          <th class="border border-gray-400 px-4 py-2">Action</th>
+        </tr>
+      </thead>
+      <tbody id="todoTable"></tbody>
+    </table>
+  </div>
+<script src="../js/home.js" defer></script>
+
+</body>
+</html>
